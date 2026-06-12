@@ -1,0 +1,63 @@
+{
+  "companyName": "示例科技",
+  "stockCode": "600000",
+  "analysisDate": "2026-06-11",
+  "historicalData": {
+    "years": ["2021", "2022", "2023", "2024", "2025"],
+    "income": {
+      "revenue": [80, 90, 100, 110, 120],
+      "cogs": [48, 54, 60, 64, 69],
+      "grossProfit": [32, 36, 40, 46, 51],
+      "sellingExp": [4, 4.5, 5, 5.5, 6],
+      "adminExp": [6, 6.5, 7, 7.5, 8],
+      "rdExp": [5, 5.5, 6, 6.5, 7],
+      "financeExp": [0.5, 0.4, 0.3, 0.3, 0.2],
+      "netProfit": [14.5, 17.1, 19.7, 24.2, 27.8]
+    },
+    "balance": {
+      "totalAssets": [150, 165, 180, 200, 220],
+      "totalLiabilities": [60, 66, 72, 78, 84],
+      "netEquity": [90, 99, 108, 122, 136],
+      "goodwill": [2, 2, 2, 2, 2],
+      "inventory": [12, 13, 14, 15, 16],
+      "accountsReceivable": [8, 9, 10, 11, 12]
+    },
+    "cashflow": {
+      "operatingCF": [18, 20, 22, 25, 28],
+      "investingCF": [-10, -12, -14, -15, -16],
+      "financingCF": [-5, -6, -5, -7, -8]
+    }
+  },
+  "assumptions": {
+    "base": {
+      "revenueGrowth": [0.10, 0.08, 0.06, 0.05, 0.04],
+      "grossMargin": [0.43, 0.43, 0.42, 0.42, 0.42],
+      "sellingRate": [0.05, 0.05, 0.05, 0.05, 0.04],
+      "adminRate": [0.067, 0.065, 0.063, 0.060, 0.058],
+      "rdRate": [0.058, 0.056, 0.055, 0.053, 0.052],
+      "financeExp": [0.2, 0.2, 0.2, 0.2, 0.2],
+      "taxRate": 0.25,
+      "depreciationRate": 0.03,
+      "capexRate": 0.05,
+      "nwcRate": 0.02
+    },
+    "wacc": {
+      "riskFreeRate": 0.025,
+      "equityRiskPremium": 0.07,
+      "beta": 1.1,
+      "costOfDebt": 0.045,
+      "debtRatio": 0.25,
+      "taxRate": 0.25
+    },
+    "terminal": {
+      "perpetualGrowthRate": 0.025,
+      "exitMultiple": 15
+    }
+  },
+  "forecastYears": ["2026E", "2027E", "2028E", "2029E", "2030E"],
+  "shareInfo": {
+    "totalShares": 10,
+    "currentPrice": 35.0,
+    "netDebt": 10
+  }
+}
