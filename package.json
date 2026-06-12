@@ -1,0 +1,52 @@
+{
+  "name": "ty-research-toolkit",
+  "version": "1.0.0",
+  "description": "公募基金基本面研究工具包 — 平台无关的财报分析、可比公司、DCF估值、行业研究提示词 + Excel/HTML 生成器。支持 Claude Code、Cursor、Copilot、Gemini CLI 及任何 AI 对话。",
+  "main": "core/generators/excel-generator.js",
+  "bin": {
+    "ty-research": "./bin/ty.js",
+    "ty": "./bin/ty.js"
+  },
+  "exports": {
+    "./generators/financial-report": "./core/generators/financial-report.js",
+    "./generators/comparable-table": "./core/generators/comparable-table.js",
+    "./generators/valuation-dcf": "./core/generators/valuation-dcf.js",
+    "./generators/industry-report": "./core/generators/industry-report.js",
+    "./generators/excel-generator": "./core/generators/excel-generator.js"
+  },
+  "files": [
+    "bin/",
+    "core/",
+    "adapters/",
+    "scripts/"
+  ],
+  "scripts": {
+    "test": "node tests/test-excel-generator.js && node tests/test-financial-report.js && node tests/test-comparable-table.js && node tests/test-valuation-dcf.js && node tests/test-industry-report.js",
+    "test:core": "node tests/test-excel-generator.js",
+    "test:report": "node tests/test-financial-report.js",
+    "install:claude": "node bin/ty.js install --platform claude-code",
+    "install:cursor": "node bin/ty.js install --platform cursor",
+    "install:copilot": "node bin/ty.js install --platform copilot",
+    "install:gemini": "node bin/ty.js install --platform gemini-cli",
+    "install:generic": "node bin/ty.js install --platform generic",
+    "install:all": "node bin/ty.js install --platform all"
+  },
+  "keywords": [
+    "finance",
+    "research",
+    "DCF",
+    "valuation",
+    "comparable-company",
+    "industry-research",
+    "financial-report",
+    "ai-prompt",
+    "claude-code",
+    "cursor",
+    "copilot",
+    "gemini-cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

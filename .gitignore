@@ -1,0 +1,7 @@
+node_modules/
+output/excel/*.xlsx
+output/excel/*.json
+output/reports/*.html
+output/reports/*.md
+!output/excel/.gitkeep
+!output/reports/.gitkeep
